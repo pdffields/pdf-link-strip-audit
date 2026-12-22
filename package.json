@@ -1,0 +1,23 @@
+{
+  "name": "pdf-link-strip-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to scan PDF binaries for clickable /Link annotations, external /URI hyperlinks, /GoToR remote jumps, and /Launch actions before stripping links.",
+  "type": "module",
+  "bin": {
+    "pdf-link-strip-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "links",
+    "uri",
+    "security",
+    "sanitize",
+    "pdffields",
+    "cli"
+  ],
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/remove-links-from-pdf"
+}
